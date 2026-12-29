@@ -1,7 +1,8 @@
+ 
 <!-- ░░ SYSTEM BOOT: ibtriz.exe ░░ -->
 
 <p align="left">
-  <img align="center" alt="Gif-boo" height="45" src="img/gifs/boo.gif">
+  <img align="center" alt="Boo" height="45" src="img/gifs/boo.gif">
   <a href="https://git.io/typing-svg">
     <img align="center" src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1000&color=74A8FD&vCenter=true&width=620&lines=Hi!+I'm+Beatriz;QA+Engineer+%E2%86%92+Backend+Engineering;thinking+in+systems%2C+not+just+in+tests;quality+is+an+architecture+decision" alt="Typing SVG" />
   </a>
@@ -18,7 +19,8 @@
 ```
 // ibtriz.exe — loaded
 // role        : QA Engineer · transitioning to Backend Engineering
-// interests   : backend systems · cloud · reliability at scale
+// interests   : backend systems · cloud · data engineering
+// philosophy  : reliability is a design constraint
 ```
 
 ---
@@ -27,30 +29,37 @@
 
 **QA Engineer** at Itaú Unibanco, transitioning toward **Backend Engineering**.
 
-My background in test automation and software quality shapes how I approach engineering: understanding systems, questioning assumptions, and treating reliability as a **design constraint**.
+My background in test automation and software quality shapes how I approach engineering: understanding system behavior, questioning assumptions, and treating reliability as a design constraint.
 
-Driven by:
+I'm particularly interested in:
 
-- **shift-left testing**
-- understanding architecture before writing code — and designing it too
-- building quality as part of the product itself, not bolted on afterward
-- using the end user as the real acceptance criteria
+- backend architecture and distributed systems
+- API design and software reliability
+- cloud infrastructure and observability
+- data engineering and system integration
 
-My experience finding edge cases motivates me to move beyond validating systems and contribute to building them.
+I believe quality should be designed into a system, not validated only after it's built.
 
-**PT-BR:** QA Engineer no Itaú, em migração para Engenharia Backend. Minha experiência com automação e qualidade influencia como penso sistemas: além de testar, quero participar de como são projetados e construídos.
+I'm now expanding my engineering skills to contribute not only to how systems are tested, but also to how they are designed, implemented, and operated.
+
+**PT-BR:** QA Engineer no Itaú, em transição para Engenharia Backend. Minha experiência com automação e qualidade influencia como penso sistemas: quero participar não apenas da validação, mas também do projeto, desenvolvimento e operação de soluções.
 
 ---
 
 ### <img align="left" alt="•" height="30" src="img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> featured project: Race Strategy Simulator 🏎️
 
-A Java backend that imports public motorsport data, lets you configure race strategies and compares the results through an API.
+A Java-based backend for motorsport race strategy analysis.
 
-**Status:** planning · **First version:** Sep 2027
+The project aims to ingest public racing data, model race conditions, simulate strategic scenarios, and expose comparative results through a REST API.
+
+**Focus:** Java · Spring Boot · PostgreSQL · Docker
+
+**Status:** planning  
+**Target:** September 2027
 
 ---
 
-### <img align="left" alt="•" height="30" src="img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> stack
+### <img align="left" alt="•" height="30" src="img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> tech stack
 
 **What I use**
 
@@ -80,7 +89,7 @@ A Java backend that imports public motorsport data, lets you configure race stra
 ![AWS](https://img.shields.io/badge/-AWS-0A0A0F?style=flat-square&logo=amazonaws&logoColor=74A8FD)
 
 <!--
-Guardados para quando você usar ou começar a estudar (mova para a seção certa):
+Future technologies — move to the appropriate section as you gain experience:
 
 ![Maven](https://img.shields.io/badge/-Maven-0A0A0F?style=flat-square&logo=apachemaven&logoColor=74A8FD)
 ![Terraform](https://img.shields.io/badge/-Terraform-0A0A0F?style=flat-square&logo=terraform&logoColor=74A8FD)
@@ -96,35 +105,50 @@ Guardados para quando você usar ou começar a estudar (mova para a seção cert
 
 ---
 
-<img align="right" height="220" src="https://github.com/ibtriz/ibtriz/blob/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/gifs/kirby2.gif" alt="kirby gif" />
+<img align="right" height="220" src="https://github.com/ibtriz/ibtriz/blob/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/gifs/kirby2.gif" alt="Kirby gif" />
 
 ### <img align="left" alt="•" height="30" src="img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> building
 
-- **Now:** Java fundamentals and OOP
-- **Next:** REST APIs with Spring Boot + PostgreSQL
-- **Later:** Docker, CI/CD, AWS, observability
+**Current focus**
+- Java fundamentals and object-oriented programming
+- Data structures and algorithms
+- SQL and relational database concepts
+
+**Next milestones**
+- REST APIs with Spring Boot
+- PostgreSQL and database modeling
+- Unit and integration testing
+
+**Exploring**
+- Docker and CI/CD
+- AWS cloud architecture
+- Observability and distributed systems
 
 ---
 
-<img align="right" height="220" src="https://github.com/ibtriz/ibtriz/blob/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/gifs/mimikyuu.gif" alt="mimikyu gif" />
+<img align="right" height="220" src="https://github.com/ibtriz/ibtriz/blob/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/gifs/mimikyuu.gif" alt="Mimikyu gif" />
 
 ### <img align="left" alt="•" height="30" src="img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> certifications
 
 ```
+// achievements
+
 ✓  GitHub Foundations            Achieved!
-◌  AWS Cloud Practitioner        ← loading [▓▓░░░░░░]
-◌  AWS Associate                 ← next
+
+// currently working toward
+
+◌  AWS Certified Cloud Practitioner
+◌  AWS Associate Certification   ← next
 ```
 
 ---
 
 ### <img align="left" alt="•" height="30" src="img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> connect
 
-<a href="https://www.linkedin.com/in/beatriz-francelino-borges-carneiro/">LinkedIn</a> ·
-<a href="https://builder.aws.com/community/@ibtrizz?tab=badges">AWS Builder Center</a> ·
-<a href="https://github.com/ibtriz">GitHub</a> ·
-<a href="https://www.hackerrank.com/profile/ibtriz">HackerRank</a> ·
-<a href="https://leetcode.com/u/ibtriz/">LeetCode</a>
+<a href="https://www.linkedin.com/in/beatriz-francelino-borges-carneiro/" target="_blank">LinkedIn</a> ·
+<a href="https://builder.aws.com/community/@ibtrizz?tab=badges" target="_blank">AWS Builder Center</a> ·
+<a href="https://www.hackerrank.com/profile/ibtriz" target="_blank">HackerRank</a> ·
+<a href="https://leetcode.com/u/ibtriz/" target="_blank">LeetCode</a>
 
 ---
 
@@ -132,9 +156,8 @@ Guardados para quando você usar ou começar a estudar (mova para a seção cert
   // se você chegou até aqui, parabéns.
   // a cobertura de testes da vida raramente inclui os edge cases.
   // mas a gente testa mesmo assim.
-  // — ibtriz
 -->
 
 <p align="center">
-  <sub><code>// quality is not a phase. it's an architecture decision.</code></sub>
+  <sub><code>// from testing systems to engineering them.</code></sub>
 </p>
