@@ -8,7 +8,7 @@
 </p>
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/beatriz-francelino-borges-carneiro/" target="_blank">
+  <a href="https://www.linkedin.com/in/beatriz-francelino/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=74A8FD" />
   </a>
 </div>
@@ -174,7 +174,7 @@ A little bit of cybercore, and probably too many browser tabs.
 
 ### <img align="left" alt="Luma" height="30" src="https://raw.githubusercontent.com/ibtriz/ibtriz/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> connect
 
-<a href="https://www.linkedin.com/in/beatriz-francelino-borges-carneiro/" target="_blank">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/beatriz-francelino/" target="_blank">LinkedIn</a> ·
 <a href="https://builder.aws.com/community/@ibtrizz?tab=badges" target="_blank">AWS Builder Center</a> ·
 <a href="https://www.hackerrank.com/profile/ibtriz" target="_blank">HackerRank</a> ·
 <a href="https://leetcode.com/u/ibtriz/" target="_blank">LeetCode</a>
