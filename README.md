@@ -105,14 +105,14 @@ Future technologies — move to the appropriate section as you gain experience:
 
 ---
 
-<img align="right" height="220" src="https://github.com/ibtriz/ibtriz/blob/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/gifs/kirby2.gif" alt="Kirby gif" />
-
 ### <img align="left" alt="•" height="30" src="img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> building
 
 **Current focus**
 - Java fundamentals and object-oriented programming
 - Data structures and algorithms
 - SQL and relational database concepts
+
+<img align="right" height="220" src="https://github.com/ibtriz/ibtriz/blob/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/gifs/kirby2.gif" alt="Kirby gif" />
 
 **Next milestones**
 - REST APIs with Spring Boot
@@ -137,7 +137,7 @@ Future technologies — move to the appropriate section as you gain experience:
 
 // currently working toward
 
-◌  AWS Certified Cloud Practitioner
+◌  AWS Certified Cloud Practitioner ˚｡˚ ▰▰▰▱ now loading
 ◌  AWS Associate Certification   ← next
 ```
 
