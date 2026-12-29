@@ -54,9 +54,6 @@ The project aims to ingest public racing data, model race conditions, simulate s
 
 **Focus:** Java · Spring Boot · PostgreSQL · Docker
 
-**Status:** planning  
-**Target:** September 2027
-
 ---
 
 ### <img align="left" alt="•" height="30" src="img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> tech stack
