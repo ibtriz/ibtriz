@@ -20,7 +20,6 @@
 
 user        : Beatriz
 role        : Backend Engineer
-background  : Quality Engineering
 interests   : backend systems · data · cloud
 status      : learning, building, debugging
 ```
