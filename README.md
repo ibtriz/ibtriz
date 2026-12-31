@@ -28,7 +28,7 @@ status      : learning, building, debugging
 
 ### <img align="left" alt="Luma" height="30" src="https://raw.githubusercontent.com/ibtriz/ibtriz/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> who am i
 
-Hey! I'm Beatriz, I'm building my path in **Backend Engineering** with Java, with a strong interest in **data**.
+I'm building my path in **Backend Engineering** with Java, with a strong interest in **data**.
 
 I work at Itaú Unibanco with APIs, integrations, Python automation and production logs. My background in Quality Engineering taught me to think about failures and edge cases from the design stage.
 
