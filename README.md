@@ -192,13 +192,3 @@ A little bit of cybercore, and probably too many browser tabs.
 
 
 <!-- SYSTEM BOOT: ibtriz.exe -->
-
-<p align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1000&color=74A8FD&vCenter=true&width=620&lines=Hi!+I'm+Beatriz;Software+Engineer;Backend+Java+%26+Data;building+reliable+systems%2C+one+layer+at+a+time" alt="Hi, I'm Beatriz. Software Engineer, Backend Java and Data" />
-  </a>
-</p>
-
-[LinkedIn](https://www.linkedin.com/in/beatriz-francelino/) · [Portfolio](https://ibtriz.github.io/presentation/) · [LeetCode](https://leetcode.com/u/ibtriz/) · [HackerRank](https://www.hackerrank.com/profile/ibtriz) · [AWS Builder Center](https://builder.aws.com/community/@ibtrizz?tab=badges)
-
----
