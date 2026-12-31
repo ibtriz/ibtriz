@@ -29,9 +29,9 @@ status      : learning, building, debugging
 
 ### <img align="left" alt="Luma" height="30" src="https://raw.githubusercontent.com/ibtriz/ibtriz/fbe4c9a915effc10ccd745d63b02a9db30847eaf/img/png/blue_luma__super_mario_galaxy__png_by_sylvanbey_dfwxwsw-pre.png"> who am i
 
-Hey! I'm Beatriz, a software engineer focused on **Backend Engineering**, with a background in **Quality Engineering**.
+Hey! I'm Beatriz, I'm building my path in **Backend Engineering** with Java, with a strong interest in **data**.
 
-My journey in software started with quality assurance, test automation and understanding how applications behave in real-world scenarios. Working with APIs, integrations and production systems shaped the way I approach engineering: looking beyond individual components, questioning assumptions and understanding how technical decisions affect an entire system.
+I work at Itaú Unibanco with APIs, integrations, Python automation and production logs. My background in Quality Engineering taught me to think about failures and edge cases from the design stage.
 
 Now, I'm expanding that perspective into software development, focusing on:
 
@@ -190,3 +190,16 @@ A little bit of cybercore, and probably too many browser tabs.
 <p align="center">
   <sub><code>// from testing systems to engineering them.</code></sub>
 </p>
+
+
+<!-- SYSTEM BOOT: ibtriz.exe -->
+
+<p align="left">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1000&color=74A8FD&vCenter=true&width=620&lines=Hi!+I'm+Beatriz;Software+Engineer;Backend+Java+%26+Data;building+reliable+systems%2C+one+layer+at+a+time" alt="Hi, I'm Beatriz. Software Engineer, Backend Java and Data" />
+  </a>
+</p>
+
+[LinkedIn](https://www.linkedin.com/in/beatriz-francelino/) · [Portfolio](https://ibtriz.github.io/presentation/) · [LeetCode](https://leetcode.com/u/ibtriz/) · [HackerRank](https://www.hackerrank.com/profile/ibtriz) · [AWS Builder Center](https://builder.aws.com/community/@ibtrizz?tab=badges)
+
+---
